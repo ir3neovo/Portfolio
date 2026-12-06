@@ -64,6 +64,14 @@ const projects = [
     github: "https://github.com/ir3neovo/TowerDefense-CPP",
   },
 
+  {
+    id: 8,
+    title: "Machine Checkup — Machine Failure Detection",
+    tech: "Python • scikit-learn • pandas • NumPy • Matplotlib",
+    description:
+      "Tuned three classifiers on 10,000 machine observations, achieving 83.8% failure recall versus 57.4% for the baseline under the same 5% inspection budget. Course project in a three-person team (Nov.–Dec. 2026).",
+    github: "https://github.com/XuanziWang/ECE1513-machine-failure-detection",
+  },
 ]
 
 export default projects
