@@ -69,7 +69,7 @@ const projects = [
     title: "Machine Checkup — Machine Failure Detection",
     tech: "Python • scikit-learn • pandas • NumPy • Matplotlib",
     description:
-      "Tuned three classifiers on 10,000 machine observations, achieving 83.8% failure recall versus 57.4% for the baseline under the same 5% inspection budget. Course project in a three-person team (Nov.–Dec. 2026).",
+      "Independently tuned three classifiers on 10,000 synthetic AI4I observations. SVM and random forest achieved 83.8% held-out failure recall versus 57.4% for logistic regression at an illustrative 5% inspection budget. Improved experiment traceability with reproducible result exports.",
     github: "https://github.com/XuanziWang/ECE1513-machine-failure-detection",
   },
 ]

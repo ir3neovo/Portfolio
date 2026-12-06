@@ -31,7 +31,7 @@ function Projects() {
               return (
                 <div
                   key={project.id}
-                  className={`project-card ${isFlipped ? "flipped" : ""}`}
+                  className={`project-card ${project.id === 8 ? "machine-checkup-card" : ""} ${isFlipped ? "flipped" : ""}`}
                 >
                   <div className="project-card-inner">
 
@@ -55,6 +55,7 @@ function Projects() {
                     {/* BACK */}
                     <div
                       className="project-card-back"
+                      tabIndex={project.id === 8 && isFlipped ? 0 : -1}
                       aria-hidden={!isFlipped}
                     >
                       <h3>{project.title}</h3>

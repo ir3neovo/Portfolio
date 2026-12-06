@@ -1053,3 +1053,11 @@ button.flip-hint:hover {
     height: 42px;
   }
 }
+/* Accommodate the fifth navigation link on narrow screens. */
+.nav-links { flex-wrap: wrap; column-gap: clamp(16px, 5vw, 80px); row-gap: 4px; }
+/* Keep Machine Checkup details accessible within the standard card size. */
+.machine-checkup-card .project-card-back { justify-content: flex-start; overflow-y: auto; }
+@media (max-width: 650px) {
+  .nav-links { column-gap: 14px; }
+  .machine-checkup-card .project-card-back { padding: 24px; }
+}
