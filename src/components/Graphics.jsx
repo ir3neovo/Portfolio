@@ -8,13 +8,19 @@ import graphic5 from "../assets/graphic_5.png"
 import graphic6 from "../assets/graphic_6.png"
 import graphic7 from "../assets/graphic_7.png"
 import graphic8 from "../assets/graphic_8.gif"
+import graphic9 from "../assets/graphic_9.png"
+import graphic10 from "../assets/graphic_10.png"
+import graphic11 from "../assets/graphic_11.png"
+import graphic12 from "../assets/graphic_12.png"
 import background2 from "../assets/background2.png"
 import HomeButton from "./HomeButton"
 import "./Graphics.css"
 
 const assets = { "graphic_1.png": graphic1, "graphic_2.png": graphic2,
   "graphic_3.png": graphic3, "graphic_4.png": graphic4, "graphic_5.png": graphic5,
-  "graphic_6.png": graphic6, "graphic_7.png": graphic7, "graphic_8.gif": graphic8 }
+  "graphic_6.png": graphic6, "graphic_7.png": graphic7, "graphic_8.gif": graphic8,
+  "graphic_9.png": graphic9, "graphic_10.png": graphic10,
+  "graphic_11.png": graphic11, "graphic_12.png": graphic12 }
 
 export default function Graphics() {
   const [animationAllowed, setAnimationAllowed] = useState(() => !window.matchMedia("(prefers-reduced-motion: reduce)").matches)

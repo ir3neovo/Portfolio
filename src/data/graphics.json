@@ -38,5 +38,25 @@
     "id": 8,
     "file": "graphic_8.gif",
     "alt": "Red animated Spring Festival recruitment poster with festive decorations and cartoon characters."
+  },
+  {
+    "id": 9,
+    "file": "graphic_9.png",
+    "alt": "Vintage cream and teal IEHO postcard design with a city collage, travel tag, camera, and postage stamp."
+  },
+  {
+    "id": 10,
+    "file": "graphic_10.png",
+    "alt": "White and blue IEHO postcard design featuring the Montreal skyline at sunset and a blue postage stamp."
+  },
+  {
+    "id": 11,
+    "file": "graphic_11.png",
+    "alt": "Black-and-white IEHO postcard design with a city skyline, line-drawn train, paper airplane, and postage stamp."
+  },
+  {
+    "id": 12,
+    "file": "graphic_12.png",
+    "alt": "Orange Halloween social poster with a cartoon ghost holding a pumpkin, spiders, and decorative bats."
   }
 ]
