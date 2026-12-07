@@ -3,26 +3,36 @@
   padding: 120px 40px 110px;
   background: center / cover no-repeat;
 }
-.graphics-container { width: min(1000px, 100%); margin: 0 auto; }
+.graphics-container { width: min(1100px, 100%); margin: 0 auto; }
 .graphics-container h1 { font-size: 56px; font-style: italic; font-weight: 400; color: #747474; margin-bottom: 16px; }
 .graphics-intro { font-size: 18px; font-style: italic; margin-bottom: 28px; }
-.graphics-carousel { padding: 24px; border-radius: 30px; background: rgba(255,255,255,.85); }
-.graphics-navigation { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-
-.graphics-carousel button { min-height: 44px; min-width: 44px; padding: 10px 18px; border: 1px solid #527f89; border-radius: 24px; color: #365f68; background: white; font: inherit; cursor: pointer; }
-.graphics-carousel button:hover { background: #edf4f4; }
-.graphics-carousel button:focus-visible { outline: 3px solid #527f89; outline-offset: 4px; }
-.graphics-image-frame { height: clamp(300px, 62vh, 680px); display: flex; justify-content: center; align-items: center; }
-.graphics-image-frame img { display: block; width: 100%; height: 100%; object-fit: contain; }
-.graphics-navigation { margin-top: 20px; }
-.graphics-navigation p { text-align: center; line-height: 1.5; }
-.graphics-navigation button { flex-shrink: 0; font-size: 24px; }
-.graphics-animation-toggle { display: block; margin: 16px auto 0; }
+.graphics-grid { columns: 3; column-gap: 24px; }
+.graphic-card {
+  position: relative;
+  break-inside: avoid;
+  margin: 0 0 24px;
+  border-radius: 20px;
+  overflow: hidden;
+  background: rgba(255,255,255,.85);
+  box-shadow: 0 6px 24px rgba(80,120,125,.08);
+}
+.graphic-card img { display: block; width: 100%; height: auto; }
+.graphic-card button { min-height: 44px; padding: 10px 16px; border: 1px solid #527f89; border-radius: 24px; color: #365f68; background: white; font: inherit; cursor: pointer; }
+.graphic-card button:focus-visible { outline: 3px solid #527f89; outline-offset: 3px; }
+.graphic-animation-toggle { position: absolute; bottom: 12px; right: 12px; }
+.graphic-animation-placeholder { aspect-ratio: 3 / 4; display: grid; place-items: center; padding: 16px; }
+@media (max-width: 900px) {
+  .graphics-grid { columns: 2; column-gap: 18px; }
+  .graphic-card { margin-bottom: 18px; }
+}
 @media (max-width: 650px) {
   .graphics-section { padding: 135px 16px 110px; }
   .graphics-container h1 { font-size: 42px; }
-  .graphics-carousel { padding: 18px 12px; }
-
-  .graphics-navigation { gap: 8px; }
-  .graphics-navigation p { font-size: 14px; }
+  .graphics-grid { column-gap: 12px; }
+  .graphic-card { margin-bottom: 12px; border-radius: 12px; }
+  .graphic-card button { font-size: 12px; padding: 8px; }
+  .graphic-animation-toggle { bottom: 6px; right: 6px; }
+}
+@media (max-width: 340px) {
+  .graphics-grid { columns: 1; }
 }

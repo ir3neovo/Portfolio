@@ -344,7 +344,7 @@ button.flip-hint:hover {
 /* NAVBAR */
 
 .navbar {
-  position: absolute;
+  position: fixed;
   top: 0;
   left: 0;
   width: 100%;
@@ -356,6 +356,9 @@ button.flip-hint:hover {
   gap: 36px;
 
   padding-top: 42px;
+  padding-bottom: 16px;
+  background: rgba(248, 246, 248, 0.94);
+  backdrop-filter: blur(8px);
 }
 
 .nav-line {
