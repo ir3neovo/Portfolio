@@ -357,8 +357,7 @@ button.flip-hint:hover {
 
   padding-top: 42px;
   padding-bottom: 16px;
-  background: rgba(248, 246, 248, 0.94);
-  backdrop-filter: blur(8px);
+  background: transparent;
 }
 
 .nav-line {
